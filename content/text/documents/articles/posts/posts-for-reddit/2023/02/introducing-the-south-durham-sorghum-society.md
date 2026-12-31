@@ -7,57 +7,44 @@ score: "67 up / 39 down, ~12K views (as viewed ~3 years after posting)"
 capture: full transcript, supplied directly by the requester after WebFetch and curl attempts against Reddit's site and JSON/API endpoints were all blocked by bot detection
 ---
 
-Posted by u/emsenn0. Text below is as supplied; promoted/ad content interleaved
-in the source page (Cursor, Anthropic, TRYNGOLZA sponsorships) is omitted as
-noise, not part of the discussion.
+Posted by u/emsenn0.
+Text below is as supplied;
+promoted/ad content interleaved in the source page (Cursor, Anthropic, TRYNGOLZA sponsorships) is omitted as noise, not part of the discussion.
 
 ## Post body
 
-The South Durham Sorghum Society is a group of folk in the south part of
-Durham, North Carolina, who grow and use sorghum.
+The South Durham Sorghum Society is a group of folk in the south part of Durham, North Carolina, who grow and use sorghum.
 
 **What's sorghum?**
 
-It's botanical name is *Sorghum bicolor*. It looks a lot like corn when its
-growing, except with a big puff of seeds on top, instead of cobs along the
-side.
+It's botanical name is *Sorghum bicolor*.
+It looks a lot like corn when its growing, except with a big puff of seeds on top, instead of cobs along the side.
 
 **What's it used for?**
 
 The seeds can be used like a grain, the stalks can be used to make molasses
-and - this is cool - the strands the seeds grow on are what brooms are
-traditionally made from! (Another name for sorghum is "broom corn".)
+and - this is cool - the strands the seeds grow on are what brooms are traditionally made from!
+(Another name for sorghum is "broom corn".)
 
 **Why grow it?**
 
-Well, it can be used for lots, it grows pretty easily, and while it isn't that
-popular these days, it's been grown here since the early days of colonial
-settlement, which means it grows wild around here, all around I-40 and other
-highways. That can help us create a grex, a strain of the plant that will have
-strong diverse genetics, serving as a good base for cultivating variants that
-have the qualities we want (good molasses for some, good grain for others...).
+Well, it can be used for lots, it grows pretty easily, and while it isn't that popular these days, it's been grown here since the early days of colonial settlement, which means it grows wild around here, all around I-40 and other highways.
+That can help us create a grex, a strain of the plant that will have strong diverse genetics, serving as a good base for cultivating variants that have the qualities we want (good molasses for some, good grain for others...).
 
 The South Durham Sorghum Society is planning to do two seed swaps this year -
-one on March 12th, and another on November 12th. In addition to sharing
-cultivated variants, we also ask participants to contribute a portion to our
-grexing mix, which will also include seed gotten from elsewhere around the
-world.
+one on March 12th, and another on November 12th.
+In addition to sharing cultivated variants, we also ask participants to contribute a portion to our grexing mix, which will also include seed gotten from elsewhere around the world.
 
-This first event, we'll be giving out a mix of sorghum seeds to anyone that
-wants them, and will be happy to answer any questions folk might have about
-how to succeed in growing it, with their particular garden situation.
+This first event, we'll be giving out a mix of sorghum seeds to anyone that wants them, and will be happy to answer any questions folk might have about how to succeed in growing it, with their particular garden situation.
 
-We're also planning to organize a few events to talk about things like
-processing sorghum grain and making molasses, in the future.
+We're also planning to organize a few events to talk about things like processing sorghum grain and making molasses, in the future.
 
 **How do I join?**
 
-You can just show up to any of our events, but if you want to help organize
-those events, we do that on OpenCollective so message us there!
+You can just show up to any of our events, but if you want to help organize those events, we do that on OpenCollective so message us there!
 
-Our first event is going to be a Spring Seed Swap, on March 12th at Pineywood
-Park. Come learn a bit about how to grow sorghum, and pick up some free seeds
-to get yourself started!
+Our first event is going to be a Spring Seed Swap, on March 12th at Pineywood Park.
+Come learn a bit about how to grow sorghum, and pick up some free seeds to get yourself started!
 
 > Note: this differs from the [OpenCollective post of the same
 > title](../../posts-for-open-collective/2023/02/12/2023-02-12-introducing-the-south-durham-sorghum-society.md)
@@ -67,12 +54,14 @@ to get yourself started!
 
 ## Comments
 
-**itsbahamadave** (+10): I think I have a bottle of that sorghum based Chinese
-liquor- we'll toast to your success!
+**itsbahamadave** (+10):
+I think I have a bottle of that sorghum based Chinese liquor- we'll toast to your success!
 
-**Harbinger23** (+7): This is very cool! I love eating sorghum (and tolerate
-the cooking part so I can eat it). I'm allergic to wheat and corn, so it's a
-staple for me.
+**Harbinger23** (+7):
+This is very cool!
+I love eating sorghum (and tolerate the cooking part so I can eat it).
+I'm allergic to wheat and corn,
+so it's a staple for me.
 > **emsenn0 (OP)** (+4): Hey, super-excited to hear there's another
 > sorghum-lover active on our local subreddit! I'll be honest, I don't have
 > *that* much experience eating it myself, I came to the plant out of an
@@ -90,8 +79,8 @@ staple for me.
 >>> either a gas stove or fire, or at least a high-watt electric burner, btw.
 >>>> **Harbinger23** (+2): That is an awesome tip! Thank you!
 
-**EmergencySolution1** (+3): Why aren't you focusing on native plants rather
-than an invasive species?
+**EmergencySolution1** (+3):
+Why aren't you focusing on native plants rather than an invasive species?
 > **emsenn0 (OP)** (+29, edited): This is a good question!
 >
 > *[edit: lol so stop downvoting it! I'm proud of the learning and work that
@@ -150,8 +139,9 @@ than an invasive species?
 > not familiar with all their names lol); they've got the tell-tale hairy
 > stems.
 
-**MukdenMan** (+3): Have you read Red Sorghum? (Or seen the film based on
-part of it)
+**MukdenMan** (+3):
+Have you read Red Sorghum?
+(Or seen the film based on part of it)
 > **emsenn0 (OP)** (+3): No, I hadn't even heard of it, but a quick look at
 > the plot on Wikipedia makes it look very appealing, and I have an
 > opportunity to do some reading soon, so thank you very much for bringing it
@@ -197,22 +187,24 @@ part of it)
 > commenters — VanillaBabies, a second [deleted] account — not relevant to
 > the Society and omitted here.)*
 
-**[deleted user]**: Homemade Wendy's frosty recipe calls for this. I had no
-clue what it was!
+**[deleted user]**:
+Homemade Wendy's frosty recipe calls for this.
+I had no clue what it was!
 > **emsenn0 (OP)** (+2): Alright but hear me out a food truck that serves
 > sweet potato fries and sorghum-and-strawberry frosties to dip them in!
 
-**neon_hexagon** (+2, later edited to a 2023 Reddit-API-protest message that
-overwrote the original text — original content lost): the surviving reply
-below suggests the original comment concerned home-brewing beer with
-sorghum.
+**neon_hexagon** (+2, later edited to a 2023 Reddit-API-protest message that overwrote the original text —
+original content lost):
+the surviving reply below suggests the original comment concerned home-brewing beer with sorghum.
 > **emsenn0 (OP)** (+2): It is! Worth noting, maybe, that if its your primary
 > grain you basically will always end up with a fairly sour beer, as far as
 > I know.
 
-**cephalophile32** (+2): Well dang, I think this was growing in a decomposing
-leaf pile around one of my trees. Is it in bird seed or poultry feed by any
-chance? I'd love to experiment growing it. Already trying some amaranth!
+**cephalophile32** (+2):
+Well dang, I think this was growing in a decomposing leaf pile around one of my trees.
+Is it in bird seed or poultry feed by any chance?
+I'd love to experiment growing it.
+Already trying some amaranth!
 > **emsenn0 (OP)** (+2): I think its a part of quite a few bird seed mixes,
 > yup! If you come to the seed swap, we also grow amaranth if you wanna swap
 > some of that. Like the event says, we'll just share sorghum with whoever
@@ -220,9 +212,11 @@ chance? I'd love to experiment growing it. Already trying some amaranth!
 > we'll be letting folk pick up packets from one of our garden locations!
 >> **cephalophile32** (+2): Love it, thanks!!
 
-**CityLimitsTeddy** (+2, flair: Oak Grove): How much space would I need to
-devote to sorghum to get a jar of molasses at the end? Does it need to grow in
-my deer-free area? Or can I put it out where they can reach it?
+**CityLimitsTeddy** (+2, flair:
+Oak Grove):
+How much space would I need to devote to sorghum to get a jar of molasses at the end?
+Does it need to grow in my deer-free area?
+Or can I put it out where they can reach it?
 > **emsenn0 (OP)** (+2): If I wanted to get a quart of sorghum syrup I'd plant
 > something like Black Cane sorghum across 300sqft. Which is a lot of space
 > when we're thinking about backyards and property parcels, but not so much
@@ -234,10 +228,12 @@ my deer-free area? Or can I put it out where they can reach it?
 > source of protein all through the winter, assuming they can find it!
 >> **CityLimitsTeddy** (+2): Thank you!
 
-**Chr15t0ph3r85** (+2): I love cooking with Blackstrap and Sorghum Molasses,
+**Chr15t0ph3r85** (+2):
+I love cooking with Blackstrap and Sorghum Molasses,
 and would lose my shiz if I could get it from a local place (I do foothills
-and Mountains area now). Id love to grow it too, but I do not think I have the
-space to do it and refine it down.
+and Mountains area now).
+Id love to grow it too,
+but I do not think I have the space to do it and refine it down.
 > **fullsteambrewery** (+2): Prepare to lose that shiz! The Coharie Tribe
 > (Clinton, N.C., just outside of the Triangle) sells freshly pressed sorghum
 > syrup in the fall.
